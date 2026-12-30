@@ -1,3 +1,4 @@
+# Exercise 09: Swap Two Numbers Without Using a Third Variable
 
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
@@ -10,6 +11,7 @@ print("After swapping:")
 print("First number:", a)
 print("Second number:", b)
 
+# output
 # Enter first number: 10
 # Enter second number: 20
 # After swapping:

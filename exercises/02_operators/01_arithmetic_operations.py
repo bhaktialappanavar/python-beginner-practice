@@ -1,3 +1,4 @@
+# Exercise 01: Perform Arithmetic Operations on Two Numbers
 
 num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
@@ -11,7 +12,7 @@ if num2 != 0:
 else:
     print("Division: Cannot divide by zero")
 
-
+# output
 # Enter first number: 20
 # Enter second number: 5
 # Addition: 25.0

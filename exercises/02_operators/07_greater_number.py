@@ -1,3 +1,4 @@
+# Exercise 07: Find the Greater of Two Numbers
 
 num1 = int(input("Enter first number: "))
 num2 = int(input("Enter second number: "))
@@ -10,6 +11,7 @@ else:
     print("Both numbers are equal")
 
 
+# output
 # Enter first number: 45
 # Enter second number: 30
 # Greater number: 45

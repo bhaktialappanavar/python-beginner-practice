@@ -1,0 +1,18 @@
+# Exercise 03: Find the Greatest of Three Numbers
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    print("Greatest number:", a)
+elif b >= a and b >= c:
+    print("Greatest number:", b)
+else:
+    print("Greatest number:", c)
+
+# output
+# Enter first number: 10
+# Enter second number: 25
+# Enter third number: 15
+# Greatest number: 25
