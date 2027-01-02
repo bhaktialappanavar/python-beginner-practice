@@ -1,0 +1,12 @@
+# Exercise 03: Function with Return Value
+
+def add(a, b):
+    return a + b
+
+
+result = add(10, 20)
+
+print("Sum:", result)
+
+# output
+# Sum: 30
